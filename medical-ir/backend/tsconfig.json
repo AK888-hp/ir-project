@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                     // Support modern JS features
+    "module": "ESNext",                     // Use ESM (not CommonJS)
+    "moduleResolution": "bundler", // forces correct extension usage
+    "allowImportingTsExtensions": false,          // Resolves imports like Node
+    "rootDir": "./src",                     // Source files
+    "outDir": "./dist",                     // Compiled output
+    "strict": true,                         // Type safety
+    "esModuleInterop": true,                // Compatibility for default imports
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true                    // Skip `.d.ts` checks
+  },
+  "include": ["src"]
+}
